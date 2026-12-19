@@ -1,0 +1,8 @@
+{
+  "name": "ndov-lijn166",
+  "version": "1.0.0",
+  "main": "collector.js",
+  "dependencies": {
+    "zeromq": "^6.0.0"
+  }
+}
